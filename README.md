@@ -15,6 +15,6 @@ Un faux site de vente de jeux vidéo dématérialisés, à la manière de Steam 
 - [Noé Villeneuve](https://github.com/NonoL3Robot)
 - [Tristan Nogaret](https://github.com/Zanter12)
 
-## Licence
+## Images
 
-Le code est sous licence [MIT](LICENSE). Les images, logos et noms des jeux appartiennent à leurs éditeurs respectifs et ne sont pas couverts par cette licence.
+Les images, logos et noms des jeux appartiennent à leurs éditeurs respectifs.
