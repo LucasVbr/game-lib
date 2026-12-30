@@ -29,7 +29,6 @@
 			<li><a href="listeJeux.html">Jeux</a></li>
 			<li><a href="abonnement.html">Abonnement</a></li>
 			<li><a class="active" href="contact.html">Contact</a></li>   <!-- Page en cours mise comme active -->
-			<li><a href="aPropos.html">A propos</a></li>
 			
 			<!-- Portion pour modifier le style de la page (mode jour ou nuit et changement de couleur) -->
 			<li class="li-night-mode"><img onclick="LightModeButton(false)" id="light-mode" ></li>
@@ -51,6 +50,7 @@
 
 		<!-- Demande du genre de l'utilisateur avec une case à cocher -->
 		<h1>Formulaire de contact</h1>
+		<p><strong>Ce site est un projet étudiant archivé : ce formulaire est une démonstration, rien n'est envoyé.</strong></p>
 		<p><i>Complétez le formulaire. Les champs marqué par <em>*</em> sont <em>obligatoires</em>.</i></p>
 		<label for="male">Homme</label>
 		<input type="radio" id ="male" name="gender" value="male" checked>
@@ -100,7 +100,6 @@
 				<li><a href="listeJeux.html">Jeux</a></li>
 				<li><a href="abonnement.html">Abonnement</a></li>
 				<li><a href="contact.html">Contact</a></li>
-				<li><a href="aPropos.html">A Propos</a></li>
 			</ul>
 		</div>
 		<div>
@@ -127,18 +126,7 @@
 		 * pour plus de lisibilité.
 		 */
 		function Submit() {
-
-			/* Récupère tout les éléments HTML nécessaire */
-			let prenom = document.getElementById("fname").value;
-			let nom = document.getElementById("lname").value;
-			let age = document.getElementById("age").value;
-			let email = document.getElementById("email").value;
-			let tel = document.getElementById("telephone").value;
-			let message = document.getElementById("msg").value;
-			let button = document.getElementById('submit');
-
-			/* Execution de la fonction d'envoi */
-			button.onclick = SendContactMessage(prenom, nom, age, email, tel, message);
+			SendContactMessage();
 		}
 
 	</script>
