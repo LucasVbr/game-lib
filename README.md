@@ -1,5 +1,7 @@
 # GameLIB
 
+> Projet archivé, réalisé en première année de DUT Informatique à l'IUT de Rodez (2020-2021). Il n'est plus maintenu.
+
 [![forthebadge](./img/readmeData/website.svg)](https://lucasvbr.github.io/game-lib/)
 [![forthebadge](./img/readmeData/tutored.svg)](https://forthebadge.com)
 
@@ -34,8 +36,6 @@ Aucune installation requise, il vous suffit de cliquer sur le lien suivant : [We
 * **Lucas Vabre** _alias_ [@LucasVbr](https://github.com/lucasvbr)
 * **Noé Villeneuve** _alias_ [@NonoL3Robot](https://github.com/NonoL3Robot)
 * **Tristan Nogaret** _alias_ [@Zanter12](https://github.com/Zanter12)
-
-Lisez la liste des [contributeurs](https://github.com/lucasvbr/GameLIB/contributors) pour voir qui à aidé au projet !
 
 ## Informations
 Date de création : Novembre 2020
